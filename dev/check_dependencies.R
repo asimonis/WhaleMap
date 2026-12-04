@@ -342,10 +342,3 @@ cat("Retired packages detected:",
     sum(current_dependencies$Retired), "\n")
 
 
-#Initialize an isolated environment, Restart, and install required packages
-renv::init(bare = TRUE)
-packages_to_install <- readLines(
-  "dev/WhaleMap_packages_to_install.txt"
-)
-
-renv::install(packages_to_install)

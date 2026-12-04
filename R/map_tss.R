@@ -4,9 +4,8 @@
 # setup -------------------------------------------------------------------
 
 # libraries
-suppressPackageStartupMessages(library(rgdal))
+suppressPackageStartupMessages(library(sf))
 suppressPackageStartupMessages(library(tools))
-suppressPackageStartupMessages(library(raster))
 
 # canadian tss reader
 wrangle_tss = function(file_name, lon_col, lat_col, lstart, lend, pstart, pend){
@@ -148,15 +147,27 @@ tss_polygons = do.call(rbind, tp2)
 
 # process US tss ----------------------------------------------------------
 
-# read in data
-tss_usa = readOGR('data/raw/tss/shippinglanes/')
+# define bounding box
+tss_bbox = sf::st_bbox(
+  c(
+    xmin = -82,
+    ymin = 26,
+    xmax = -67,
+    ymax = 60
+  ),
+  crs = sf::st_crs(4326)
+)
 
 # crop to bounding box
-tss_usa = crop(tss_usa, extent(-82,-67, 26, 60))
+tss_usa = sf::st_crop(tss_usa, tss_bbox)
 
 # remove redundant layers
-tss_usa = tss_usa[!tss_usa$THEMELAYER %in% c('Speed Restrictions/Right Whales', 'Area to be Avoided'),]
-
+tss_usa = tss_usa[
+  !tss_usa$THEMELAYER %in% c(
+    'Speed Restrictions/Right Whales',
+    'Area to be Avoided'
+  ),
+]
 # test --------------------------------------------------------------------
 
 # # test with leaflet
