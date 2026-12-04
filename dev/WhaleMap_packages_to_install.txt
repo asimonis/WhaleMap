@@ -12,7 +12,6 @@ oce
 ocedata
 plotly
 purrr
-raster
 RColorBrewer
 readxl
 reshape2

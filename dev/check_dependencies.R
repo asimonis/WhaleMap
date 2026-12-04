@@ -111,10 +111,6 @@ historical_missing <- subset(
 # 3. Scan current WhaleMap source code
 # ============================================================
 
-if (!requireNamespace("renv", quietly = TRUE)) {
-  install.packages("renv")
-}
-
 dependencies <- renv::dependencies(
   path = here(),
   progress = TRUE

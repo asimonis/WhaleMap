@@ -1,15 +1,1 @@
 "Package","README_version","Installed_version","Status","Version_comparison","Load_status","Retired","Source_files","Available_on_CRAN","Windows_binary_available"
-"htmlwidgets","1.3",NA,"Missing","Missing","there is no package called ‘htmlwidgets’",FALSE,"global.R; R/build_static_map.R",TRUE,TRUE
-"leaflegend",NA,NA,"Missing","Missing","there is no package called ‘leaflegend’",FALSE,"R/build_static_map.R",TRUE,TRUE
-"leaflet","2.0.1",NA,"Missing","Missing","there is no package called ‘leaflet’",FALSE,"global.R; R/build_static_map.R",TRUE,TRUE
-"leaflet.extras","1.0.0",NA,"Missing","Missing","there is no package called ‘leaflet.extras’",FALSE,"global.R; R/build_static_map.R",TRUE,TRUE
-"oce","0.9-23",NA,"Missing","Missing","there is no package called ‘oce’",FALSE,"global.R; R/build_static_map.R; R/functions.R",TRUE,TRUE
-"ocedata",NA,NA,"Missing","Missing","there is no package called ‘ocedata’",FALSE,"R/functions.R",TRUE,TRUE
-"plotly","4.8.0",NA,"Missing","Missing","there is no package called ‘plotly’",FALSE,"global.R",TRUE,TRUE
-"readxl",NA,NA,"Missing","Missing","there is no package called ‘readxl’",FALSE,"R/proc_archived_nerw.R; R/proc_jasco_seatrac.R; R/proc_live_nerw.R; R/proc_sas_drive.R; R/write_error_email.R",TRUE,TRUE
-"reshape2",NA,NA,"Missing","Missing","there is no package called ‘reshape2’",FALSE,"R/proc_dcs.R",TRUE,TRUE
-"rnaturalearth",NA,NA,"Missing","Missing","there is no package called ‘rnaturalearth’",FALSE,"requests/2023-02-01_cole.R; requests/2023-04-07-LEMIRE.R; requests/2024-05-09_shallow.R; requests/2025-07-22_verma.R; requests/2025-09-18_GADNR.R; requests/2026-04-03_franco.R; requests/2026-04-22_zoidis.R; requests/2026-07-01_dodson.R; requests/template.R",TRUE,TRUE
-"shiny","1.2.0",NA,"Missing","Missing","there is no package called ‘shiny’",FALSE,"global.R",TRUE,TRUE
-"shinydashboard","0.7.0",NA,"Missing","Missing","there is no package called ‘shinydashboard’",FALSE,"global.R",TRUE,TRUE
-"sp","1.3-1",NA,"Missing","Missing","there is no package called ‘sp’",FALSE,"R/build_static_map.R; R/functions.R; R/proc_dcs.R",TRUE,TRUE
-"tidyverse","1.2.1",NA,"Missing","Missing","there is no package called ‘tidyverse’",FALSE,"R/functions.R; R/map_boem.R; R/map_gis.R; R/map_spd.R; R/proc_dcs.R",TRUE,TRUE

@@ -1,28 +1,28 @@
 "Package","WhaleMap_version","Installed_version","Status","Load_status","Retired"
 "rgeos","0.3-26",NA,"Missing","there is no package called ‘rgeos’",TRUE
 "RColorBrewer","1.1-2","1.1.3","Newer version installed","OK",FALSE
-"forcats","0.4.0",NA,"Missing","there is no package called ‘forcats’",FALSE
+"forcats","0.4.0","1.0.1","Newer version installed","OK",FALSE
 "stringr","1.3.1","1.6.0","Newer version installed","OK",FALSE
 "dplyr","0.8.0.1","1.2.1","Newer version installed","OK",FALSE
 "purrr","0.3.0","1.2.2","Newer version installed","OK",FALSE
-"readr","1.1.1",NA,"Missing","there is no package called ‘readr’",FALSE
+"readr","1.1.1","2.2.0","Newer version installed","OK",FALSE
 "tidyr","0.8.2","1.3.2","Newer version installed","OK",FALSE
 "tibble","2.0.1","3.3.1","Newer version installed","OK",FALSE
-"tidyverse","1.2.1",NA,"Missing","there is no package called ‘tidyverse’",FALSE
+"tidyverse","1.2.1","2.0.0","Newer version installed","OK",FALSE
 "sf","0.7-3","1.1.3","Newer version installed","OK",FALSE
 "shinybusy","0.1.2",NA,"Missing","there is no package called ‘shinybusy’",FALSE
-"leaflet.extras","1.0.0",NA,"Missing","there is no package called ‘leaflet.extras’",FALSE
-"plotly","4.8.0",NA,"Missing","there is no package called ‘plotly’",FALSE
-"ggplot2","3.1.0","4.0.4","Newer version installed","OK",FALSE
-"shinydashboard","0.7.0",NA,"Missing","there is no package called ‘shinydashboard’",FALSE
-"oce","0.9-23",NA,"Missing","there is no package called ‘oce’",FALSE
-"gsw","1.0-5",NA,"Missing","there is no package called ‘gsw’",FALSE
+"leaflet.extras","1.0.0","2.1.0","Newer version installed","OK",FALSE
+"plotly","4.8.0","4.12.1","Newer version installed","OK",FALSE
+"ggplot2","3.1.0","4.0.5","Newer version installed","OK",FALSE
+"shinydashboard","0.7.0","0.7.3","Newer version installed","OK",FALSE
+"oce","0.9-23","1.8.4","Newer version installed","OK",FALSE
+"gsw","1.0-5","1.2.0","Newer version installed","OK",FALSE
 "testthat","2.0.0",NA,"Missing","there is no package called ‘testthat’",FALSE
 "lubridate","1.7.4","1.9.5","Newer version installed","OK",FALSE
 "maptools","0.9-2",NA,"Missing","there is no package called ‘maptools’",TRUE
-"htmlwidgets","1.3",NA,"Missing","there is no package called ‘htmlwidgets’",FALSE
+"htmlwidgets","1.3","1.6.4","Newer version installed","OK",FALSE
 "htmltools","0.3.6","0.5.9","Newer version installed","OK",FALSE
 "rgdal","1.2-18",NA,"Missing","there is no package called ‘rgdal’",TRUE
-"sp","1.3-1",NA,"Missing","there is no package called ‘sp’",FALSE
-"leaflet","2.0.1",NA,"Missing","there is no package called ‘leaflet’",FALSE
-"shiny","1.2.0",NA,"Missing","there is no package called ‘shiny’",FALSE
+"sp","1.3-1","2.2.4","Newer version installed","OK",FALSE
+"leaflet","2.0.1","2.2.3","Newer version installed","OK",FALSE
+"shiny","1.2.0","1.15.0","Newer version installed","OK",FALSE
