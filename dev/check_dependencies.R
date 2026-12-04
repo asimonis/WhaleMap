@@ -126,6 +126,23 @@ dependencies <- subset(
   basename(Source) != "check_dependencies.R"
 )
 
+# Convert absolute paths to repository-relative paths
+repo_root <- normalizePath(
+  here(),
+  winslash = "/"
+)
+
+dependencies$Source <- gsub(
+  "\\\\", "/", dependencies$Source
+)
+
+dependencies$Source <- sub(
+  paste0(repo_root, "/"),
+  "",
+  dependencies$Source,
+  fixed = TRUE
+)
+
 View(dependencies)
 
 current_packages <- sort(unique(dependencies$Package))

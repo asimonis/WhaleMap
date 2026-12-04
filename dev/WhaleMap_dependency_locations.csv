@@ -1,72 +1,71 @@
 "Source","Package","Require","Version","Dev"
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/global.R","fst","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/global.R","ggplot2","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/global.R","htmltools","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/global.R","htmlwidgets","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/global.R","leaflet","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/global.R","leaflet.extras","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/global.R","lubridate","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/global.R","oce","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/global.R","plotly","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/global.R","sf","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/global.R","shiny","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/global.R","shinydashboard","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/build_static_map.R","htmltools","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/build_static_map.R","htmlwidgets","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/build_static_map.R","leaflegend","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/build_static_map.R","leaflet","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/build_static_map.R","leaflet.extras","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/build_static_map.R","lubridate","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/build_static_map.R","oce","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/build_static_map.R","purrr","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/build_static_map.R","sp","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/combine.R","fst","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/functions.R","dplyr","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/functions.R","fst","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/functions.R","lubridate","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/functions.R","oce","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/functions.R","ocedata","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/functions.R","RColorBrewer","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/functions.R","sf","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/functions.R","sp","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/functions.R","tidyverse","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/functions.R","tools","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/map_boem.R","sf","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/map_boem.R","tidyverse","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/map_dma.R","httr","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/map_dma.R","sf","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/map_gis.R","sf","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/map_gis.R","tidyverse","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/map_sma.R","httr","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/map_sma.R","lubridate","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/map_sma.R","sf","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/map_spd.R","lubridate","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/map_spd.R","sf","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/map_spd.R","tidyverse","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/map_tss.R","raster","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/map_tss.R","rgdal","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/map_tss.R","tools","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/proc_archived_nerw.R","readxl","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/proc_dcs.R","lubridate","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/proc_dcs.R","reshape2","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/proc_dcs.R","sp","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/proc_dcs.R","tidyverse","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/proc_jasco_seatrac.R","readxl","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/proc_live_nerw.R","readxl","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/proc_sas_drive.R","readxl","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/share_sarbo.R","dplyr","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/share_wi.R","dplyr","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/write_error_email.R","readxl","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/R/write_xml.R","dplyr","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/requests/2023-02-01_cole.R","rnaturalearth","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/requests/2023-04-07-LEMIRE.R","rnaturalearth","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/requests/2024-05-09_shallow.R","rnaturalearth","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/requests/2025-07-22_verma.R","rnaturalearth","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/requests/2025-09-18_GADNR.R","rnaturalearth","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/requests/2026-04-03_franco.R","rnaturalearth","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/requests/2026-04-22_zoidis.R","rnaturalearth","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/requests/2026-07-01_dodson.R","rnaturalearth","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/requests/template.R","rnaturalearth","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/server.R","dplyr","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/server.R","fst","","",FALSE
-"C:/Users/SimonisA/OneDrive - Smithsonian Institution/Documents/Github/WhaleMap/server.R","sf","","",FALSE
+"global.R","fst","","",FALSE
+"global.R","ggplot2","","",FALSE
+"global.R","htmltools","","",FALSE
+"global.R","htmlwidgets","","",FALSE
+"global.R","leaflet","","",FALSE
+"global.R","leaflet.extras","","",FALSE
+"global.R","lubridate","","",FALSE
+"global.R","oce","","",FALSE
+"global.R","plotly","","",FALSE
+"global.R","sf","","",FALSE
+"global.R","shiny","","",FALSE
+"global.R","shinydashboard","","",FALSE
+"R/build_static_map.R","htmltools","","",FALSE
+"R/build_static_map.R","htmlwidgets","","",FALSE
+"R/build_static_map.R","leaflegend","","",FALSE
+"R/build_static_map.R","leaflet","","",FALSE
+"R/build_static_map.R","leaflet.extras","","",FALSE
+"R/build_static_map.R","lubridate","","",FALSE
+"R/build_static_map.R","oce","","",FALSE
+"R/build_static_map.R","purrr","","",FALSE
+"R/build_static_map.R","sp","","",FALSE
+"R/combine.R","fst","","",FALSE
+"R/functions.R","dplyr","","",FALSE
+"R/functions.R","fst","","",FALSE
+"R/functions.R","lubridate","","",FALSE
+"R/functions.R","oce","","",FALSE
+"R/functions.R","ocedata","","",FALSE
+"R/functions.R","RColorBrewer","","",FALSE
+"R/functions.R","sf","","",FALSE
+"R/functions.R","sp","","",FALSE
+"R/functions.R","tidyverse","","",FALSE
+"R/functions.R","tools","","",FALSE
+"R/map_boem.R","sf","","",FALSE
+"R/map_boem.R","tidyverse","","",FALSE
+"R/map_dma.R","httr","","",FALSE
+"R/map_dma.R","sf","","",FALSE
+"R/map_gis.R","sf","","",FALSE
+"R/map_gis.R","tidyverse","","",FALSE
+"R/map_sma.R","httr","","",FALSE
+"R/map_sma.R","lubridate","","",FALSE
+"R/map_sma.R","sf","","",FALSE
+"R/map_spd.R","lubridate","","",FALSE
+"R/map_spd.R","sf","","",FALSE
+"R/map_spd.R","tidyverse","","",FALSE
+"R/map_tss.R","sf","","",FALSE
+"R/map_tss.R","tools","","",FALSE
+"R/proc_archived_nerw.R","readxl","","",FALSE
+"R/proc_dcs.R","lubridate","","",FALSE
+"R/proc_dcs.R","reshape2","","",FALSE
+"R/proc_dcs.R","sp","","",FALSE
+"R/proc_dcs.R","tidyverse","","",FALSE
+"R/proc_jasco_seatrac.R","readxl","","",FALSE
+"R/proc_live_nerw.R","readxl","","",FALSE
+"R/proc_sas_drive.R","readxl","","",FALSE
+"R/share_sarbo.R","dplyr","","",FALSE
+"R/share_wi.R","dplyr","","",FALSE
+"R/write_error_email.R","readxl","","",FALSE
+"R/write_xml.R","dplyr","","",FALSE
+"requests/2023-02-01_cole.R","rnaturalearth","","",FALSE
+"requests/2023-04-07-LEMIRE.R","rnaturalearth","","",FALSE
+"requests/2024-05-09_shallow.R","rnaturalearth","","",FALSE
+"requests/2025-07-22_verma.R","rnaturalearth","","",FALSE
+"requests/2025-09-18_GADNR.R","rnaturalearth","","",FALSE
+"requests/2026-04-03_franco.R","rnaturalearth","","",FALSE
+"requests/2026-04-22_zoidis.R","rnaturalearth","","",FALSE
+"requests/2026-07-01_dodson.R","rnaturalearth","","",FALSE
+"requests/template.R","rnaturalearth","","",FALSE
+"server.R","dplyr","","",FALSE
+"server.R","fst","","",FALSE
+"server.R","sf","","",FALSE
