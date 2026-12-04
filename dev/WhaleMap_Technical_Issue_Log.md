@@ -19,16 +19,17 @@ Priority: High = potential blocker or scientific correctness risk; Medium = impo
 | ID | Issue | Priority | Status | Next action |
 |:-----------|:------------|:-----------|:-----------|:------------------------|
 | WM-001 | Historical README environment differs from local R environment | Medium | Confirmed | Ask developers for supported R version, branch and dependency specification. |
-| WM-002 | Missing packages in current source scan | High | Confirmed; installation pending | Install non-retired dependencies in isolated project library after reviewing startup requirements. |
+| WM-002 | Missing packages in current source scan | High | Resolved |  |
 | WM-003 | Retired `rgdal` dependency | High | Code migration implemented; validation pending |  |
-| WM-004 | Compatibility with modern R and package APIs | High | Untested | Test startup, processing, mapping and interactive controls; record errors and warnings. |
+| WM-004 | Compatibility with modern R and package APIs | High | Packages load; application testing pending | Test startup, processing, mapping and interactive controls; record errors and warnings. |
 | WM-005 | Windows versus Linux portability | Medium | Untested | Review `Makefile`, paths, shell commands and system dependencies. |
 | WM-006 | External data and configuration requirements | High | Not assessed | Review `global.R`, ingestion scripts and sample data availability. |
-| WM-007 | Reproducible project-specific R environment | High | Planned | Check for existing environment specifications; initialize `renv` if appropriate and record working versions. |
+| WM-007 | Reproducible project-specific R environment | High | Implemented; restoration testing pending | Check for existing environment specifications; initialize `renv` if appropriate and record working versions. |
 | WM-008 | Local Shiny application launch | High | Pending | Launch original app with approved example data after resolving startup dependencies. |
 | WM-009 | Spatial and temporal correctness | High | Untested | Validate coordinate systems, geometries, boundaries, timestamps and filters against known examples. |
 | WM-010 | Upstream collaboration and development strategy | Medium | Awaiting developer input | Confirm recommended branch, architecture, data interfaces and contribution/fork strategy. |
 | WM-011 | Spatial object compatibility |  | Downstream usage reviewed; runtime testing pending |  |
+| WM-012 | Data availability |  | Awaiting example data |  |
 
 ## 3. Detailed issue notes
 
