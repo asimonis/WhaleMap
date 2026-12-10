@@ -62,6 +62,7 @@ obs$lon = round(obs$lon,4)
 obs = config_observations(obs)
 
 # rename score categories
+obs$score = as.character(obs$score)
 obs$score[obs$score == 'detected'] = 'definite acoustic'
 obs$score[obs$score == 'possibly detected'] = 'possible acoustic'
 obs$score[obs$score == 'sighted'] = 'definite visual'
