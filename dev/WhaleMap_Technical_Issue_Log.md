@@ -4,7 +4,7 @@
 **Last updated:** 2026-12-04\
 **Phase:** Local feasibility and compatibility assessment\
 **Development environment:** Windows, R 4.6.1 (ucrt), RStudio, GitHub Desktop\
-**Repository:** [https://github.com/hansenjohnson/WhaleMap\\](https://github.com/hansenjohnson/WhaleMap\){.uri} **Branch:** Local experimental branch (name and commit SHA to be verified)
+**Repository:** [[https://github.com/hansenjohnson/WhaleMap\\\\](https://github.com/hansenjohnson/WhaleMap\){.uri}]([https://github.com/hansenjohnson/WhaleMap\\](https://github.com/hansenjohnson/WhaleMap)%7B.uri%7D){.uri} **Branch:** Local experimental branch (name and commit SHA to be verified)
 
 ## 1. Objective and baseline
 
@@ -17,7 +17,7 @@ The README documents R 3.4.4 on Ubuntu 16.04.6 LTS. The local assessment found 1
 Priority: High = potential blocker or scientific correctness risk; Medium = important for reproducibility or maintenance; Low = documentation or housekeeping. Status describes investigation progress, not confirmed runtime failure.
 
 | ID | Issue | Priority | Status | Next action |
-|:-----------|:------------|:-----------|:-----------|:------------------------|
+|:--------------|:--------------|:-------------|:--------------|:--------------|
 | WM-001 | Historical README environment differs from local R environment | Medium | Confirmed | Ask developers for supported R version, branch and dependency specification. |
 | WM-002 | Missing packages in current source scan | High | Resolved |  |
 | WM-003 | Retired `rgdal` dependency | High | Code migration implemented; validation pending |  |
@@ -25,11 +25,14 @@ Priority: High = potential blocker or scientific correctness risk; Medium = impo
 | WM-005 | Windows versus Linux portability | Medium | Untested | Review `Makefile`, paths, shell commands and system dependencies. |
 | WM-006 | External data and configuration requirements | High | Not assessed | Review `global.R`, ingestion scripts and sample data availability. |
 | WM-007 | Reproducible project-specific R environment | High | Implemented; restoration testing pending | Check for existing environment specifications; initialize `renv` if appropriate and record working versions. |
-| WM-008 | Local Shiny application launch | High | Pending | Launch original app with approved example data after resolving startup dependencies. |
+| WM-008 | Local Shiny application launch | High | Core data ready; ancilllary files blocking startup | Launch original app with approved example data after resolving startup dependencies. |
 | WM-009 | Spatial and temporal correctness | High | Untested | Validate coordinate systems, geometries, boundaries, timestamps and filters against known examples. |
 | WM-010 | Upstream collaboration and development strategy | Medium | Awaiting developer input | Confirm recommended branch, architecture, data interfaces and contribution/fork strategy. |
 | WM-011 | Spatial object compatibility |  | Downstream usage reviewed; runtime testing pending |  |
-| WM-012 | Data availability |  | Awaiting example data |  |
+| WM-012 | Data availability |  | Core survey data requirements satisfied |  |
+| WM-013 | Hardcoded ancillary data requirements |  | Confirmed; four spatial datasets missing |  |
+| WM-014 | Password configuration |  | Missing; functionality under investigation |  |
+| WM-015 | Status file requirements |  | New issue; format and functionality unknown |  |
 
 ## 3. Detailed issue notes
 
@@ -90,7 +93,7 @@ Review diagnostic files for absolute local paths or sensitive information before
 ## 6. Change history
 
 | Date | Change |
-|:---------------|:------------------------------------------------------|
+|:-----------------------------------|:-----------------------------------|
 | 2026-12-04 | Initial issue log created from local package comparison, dependency scan, CRAN availability and loading results. No source-code migration or application launch verified. |
 
 ## 7. Template for new issues
