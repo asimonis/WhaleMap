@@ -4,7 +4,7 @@
 **Last updated:** 2026-12-04\
 **Phase:** Local feasibility and compatibility assessment\
 **Development environment:** Windows, R 4.6.1 (ucrt), RStudio, GitHub Desktop\
-**Repository:** [[https://github.com/hansenjohnson/WhaleMap\\\\](https://github.com/hansenjohnson/WhaleMap\){.uri}]([https://github.com/hansenjohnson/WhaleMap\\](https://github.com/hansenjohnson/WhaleMap)%7B.uri%7D){.uri} **Branch:** Local experimental branch (name and commit SHA to be verified)
+**Repository:** [[https://github.com/hansenjohnson/WhaleMap\\\\](https://github.com/hansenjohnson/WhaleMap){.uri}](%5Bhttps://github.com/hansenjohnson/WhaleMap%5D(https://github.com/hansenjohnson/WhaleMap)%7B.uri%7D){.uri} **Branch:** Local experimental branch (name and commit SHA to be verified)
 
 ## 1. Objective and baseline
 
@@ -17,7 +17,7 @@ The README documents R 3.4.4 on Ubuntu 16.04.6 LTS. The local assessment found 1
 Priority: High = potential blocker or scientific correctness risk; Medium = important for reproducibility or maintenance; Low = documentation or housekeeping. Status describes investigation progress, not confirmed runtime failure.
 
 | ID | Issue | Priority | Status | Next action |
-|:--------------|:--------------|:-------------|:--------------|:--------------|
+|:---|:---|:---|:---|:---|
 | WM-001 | Historical README environment differs from local R environment | Medium | Confirmed | Ask developers for supported R version, branch and dependency specification. |
 | WM-002 | Missing packages in current source scan | High | Resolved |  |
 | WM-003 | Retired `rgdal` dependency | High | Code migration implemented; validation pending |  |
@@ -93,7 +93,7 @@ Review diagnostic files for absolute local paths or sensitive information before
 ## 6. Change history
 
 | Date | Change |
-|:-----------------------------------|:-----------------------------------|
+|:---|:---|
 | 2026-12-04 | Initial issue log created from local package comparison, dependency scan, CRAN availability and loading results. No source-code migration or application launch verified. |
 
 ## 7. Template for new issues

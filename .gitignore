@@ -46,3 +46,7 @@ test_email.txt
 work.md
 
 .Rproj.user
+
+# Retain reusable development resources
+!/dev/check_dependencies.R
+!/dev/WhaleMap_packages_to_install.txt
