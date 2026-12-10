@@ -114,11 +114,21 @@ hidden_platforms = c('cp_king_air', 'jasco_test', 'jasco-unmanned-sp48')
 
 # load static data ---------------------------------------------------------
 
-# read in static map polygons
-load('data/processed/tss.rda')
-load('data/processed/gis.rda')
-load('data/processed/boem.rda')
-load('data/processed/spd.rda')
+# Read in static map polygons, when available
+static_files <- c(
+  "data/processed/tss.rda",
+  "data/processed/gis.rda",
+  "data/processed/boem.rda",
+  "data/processed/spd.rda"
+)
+
+for (f in static_files) {
+  if (file.exists(f)) {
+    load(f)
+  } else {
+    message("Optional spatial data not available: ", f)
+  }
+}
 
 # read in platform names
 load('data/processed/names.rda')

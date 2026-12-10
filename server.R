@@ -17,8 +17,18 @@ function(input, output, session){
   }
   
   # dynamic and seasonal management area polygons
-  load('data/processed/dma.rda')
-  load('data/processed/sma.rda')
+ management_files <- c(
+  "data/processed/dma.rda",
+  "data/processed/sma.rda"
+)
+
+for (f in management_files) {
+  if (file.exists(f)) {
+    load(f)
+  } else {
+    message("Optional spatial data not available: ", f)
+  }
+}
   
   # build date UI -------------------------------------------------------
   
@@ -510,7 +520,7 @@ function(input, output, session){
     proxy <- leafletProxy("map")
     proxy %>% clearGroup('critical_habitat_zone')
     
-    if(input$critical_habitat_zone){
+    if (isTRUE(input$critical_habitat_zone) && exists("critical_habitat_zone")) {
       
       # add mpas
       proxy %>%
@@ -537,7 +547,7 @@ function(input, output, session){
     proxy <- leafletProxy("map")
     proxy %>% clearGroup('dfo_zone')
     
-    if(input$dfo_zone){
+    if (isTRUE(input$dfo_zone) && exists("dfo_zone")) {
       
       # add polygons
       proxy %>%
@@ -564,7 +574,7 @@ function(input, output, session){
     proxy <- leafletProxy("map")
     proxy %>% clearGroup('dfo_lines')
     
-    if(input$dfo_lines){
+    if (isTRUE(input$dfo_lines) && exists("dfo_10f") && exists("dfo_20f")) {
       
       # add polygons
       proxy %>%
@@ -617,7 +627,7 @@ function(input, output, session){
     proxy <- leafletProxy("map")
     proxy %>% clearGroup('tc_zone')
     
-    if(input$tc_zone){
+    if (isTRUE(input$tc_zone) && exists("tc_zone")) {
       
       # add polygons
       proxy %>%
@@ -644,7 +654,7 @@ function(input, output, session){
     proxy <- leafletProxy("map")
     proxy %>% clearGroup('tc_ra')
     
-    if(input$tc_ra){
+    if (isTRUE(input$tc_ra) && exists("tc_ra")) {
       
       # add polygons
       proxy %>%
@@ -670,7 +680,10 @@ function(input, output, session){
     proxy <- leafletProxy("map")
     proxy %>% clearGroup('tss')
     
-    if(input$tss){
+    if (isTRUE(input$tss) &&
+        exists("tss_lines") &&
+        exists("tss_polygons") &&
+        exists("tss_usa")) {
       
       # plot shipping lanes
       
@@ -705,7 +718,7 @@ function(input, output, session){
     proxy <- leafletProxy("map")
     proxy %>% clearGroup('us_lobster')
     
-    if(input$us_lobster){
+    if (isTRUE(input$us_lobster) && exists("us_lobster")) {
       
       # add polygons
       proxy %>%
@@ -730,7 +743,7 @@ function(input, output, session){
     proxy <- leafletProxy("map")
     proxy %>% clearGroup('wind_lease')
     
-    if(input$wind_lease){
+    if (isTRUE(input$wind_lease) && exists("wind_lease")) {
       
       # add polygons
       proxy %>%
@@ -757,7 +770,7 @@ function(input, output, session){
     proxy <- leafletProxy("map")
     proxy %>% clearGroup('virginia_rfi')
     
-    if(input$virginia_rfi){
+    if (isTRUE(input$virginia_rfi) && exists("virginia_rfi")) {
       
       # add polygons
       proxy %>%
@@ -782,7 +795,7 @@ function(input, output, session){
     proxy %>% clearGroup('dma')
     
     # add polygons
-    if(input$dma & nrow(dma) > 0){
+    if (isTRUE(input$dma) && exists("dma") && nrow(dma) > 0) {
       proxy %>%
         addPolygons(data=dma, group = 'dma',
                     fill = T, 
@@ -810,7 +823,7 @@ function(input, output, session){
     proxy <- leafletProxy("map")
     proxy %>% clearGroup('sma')
     
-    if(input$sma & nrow(sma) != 0){
+    if (isTRUE(input$sma) && exists("sma") && nrow(sma) > 0) {
       
       # add polygons
       proxy %>%
@@ -839,7 +852,9 @@ function(input, output, session){
     proxy <- leafletProxy("map")
     proxy %>% clearGroup('spd')
     
-    if(input$spd & nrow(spd) != 0){
+    if (isTRUE(input$spd) &&
+        exists("spd") &&
+        nrow(spd) > 0) {
       
       # add polygons
       proxy %>%
@@ -868,7 +883,7 @@ function(input, output, session){
     proxy <- leafletProxy("map")
     proxy %>% clearGroup('alwtrp')
     
-    if(input$alwtrp){
+    if (isTRUE(input$alwtrp) && exists("alwtrp")) {
       
       # add polygons
       proxy %>%
@@ -1433,8 +1448,22 @@ function(input, output, session){
   
   # status table ------------------------------------------------------------
   
-  # make status table
-  sdf = make_status_table(status_file = status_file, index_file = index_file)
+  # Make status table when status files are available
+  if (file.exists(status_file) &&
+      file.exists(index_file)) {
+    
+    sdf <- make_status_table(
+      status_file = status_file,
+      index_file = index_file
+    )
+    
+  } else {
+    
+    sdf <- data.frame(
+      Status = "Data update status unavailable"
+    )
+    
+  }
   
   # render table
   output$status = renderTable({sdf}, 
